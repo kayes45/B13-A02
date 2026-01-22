@@ -1,0 +1,876 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechWave Podcast</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+    
+            background-color:#150927; 
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+        }
+
+        header {
+            display: flex;
+            justify-content: space-between;
+            /* border: 2px solid tomato; */
+        }
+.t{
+    color: white;
+}
+        /* nav {
+            border: 2px solid greenyellow;
+        } */
+
+        nav li {
+            list-style: none;
+
+        }
+
+        nav li a {
+            text-decoration: none;
+        }
+
+        .list {
+            display: flex;
+            gap: 20px;
+        }
+
+        .m h3,
+        .list a,
+        .icon h3 {
+            font-size: 30px;
+        }
+
+        .wv {
+            background: linear-gradient(to top, #f2f206,
+                    orange,
+                    #fa6c07,
+                    #911662,
+                    #5718c5);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            ;
+        }
+
+
+        .parent {
+            position: relative;
+        }
+
+        .bg {
+            z-index: 1;
+        }
+
+        .cir {
+            aspect-ratio: 1/1;
+            position: absolute;
+            z-index: 2;
+            top: 10%;
+            border-radius: 50%;
+            left: 39%;
+        }
+
+        .mic {
+            left: 685px;
+            top: 150px;
+            z-index: 3;
+            position: absolute;
+        }
+
+        .mic img {
+            width: 100%;
+        }
+
+        .cir img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            border-radius: 50%;
+
+
+        }
+
+        .bg img {
+            width: 100%;
+            display: block;
+        }
+
+        .new {
+            font-size: 15px;
+            position: absolute;
+            z-index: 4;
+            background-color: lightgreen;
+            right: 540px;
+            top: 121px;
+            color: black;
+            border-radius: 15px;
+            padding: 4px 10px;
+        }
+
+        .bar {
+            width: 40px;
+            height: auto;
+        }
+
+        .x {
+            width: 35%;
+            height: 26%;
+            position: absolute;
+            z-index: 5;
+            left: 33.5%;
+            bottom: 23%;
+            gap: 30px;
+        }
+
+        .x h1 {
+            text-align: center;
+            color: rgb(247, 242, 242);
+        }
+
+        .x p {
+            color: wheat;
+            text-align: center;
+        }
+
+        .x div {
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+        }
+
+       .bt1:hover{
+        transform:rotate(360deg) ;
+        transition: 1s;
+        cursor: pointer;
+       }
+
+        .bt1 {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 5px;
+            border-radius: 20px;
+            width: 200px;
+            height: 40px;
+            background-image: linear-gradient(to right,
+                    #f2f206,
+                    #fa6c07,
+                    #fe029d,
+                    #a97ff3);
+
+        }
+
+        .bt1 img {
+            width: 40px;
+            height: 37px;
+            margin: 5px;
+
+        }
+
+        .bt1 h2 {
+            text-align: center;
+        }
+
+        .bt2 {
+            border: 2px solid lightgreen;
+            background-color: #1a123a;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 4px;
+            border-radius: 20px;
+            width: 150px;
+            height: 45px;
+        }
+
+        .bt2 img {
+            margin: 10px;
+            width: 40px;
+            height: 35px;
+
+        }
+
+        .bt2 h3 {
+            color: lightgreen;
+        }
+
+        .box {
+            display: flex;
+            gap: 6px;
+            flex-wrap: wrap;
+
+        }
+
+
+        .about {
+            text-align: center;
+            background-color: #1a123a;
+            padding: 60px 230px 70px 230px;
+        }
+
+        .about h1 {
+            color: white;
+        }
+
+        .about p {
+            color: rgb(187, 184, 180);
+
+        }
+.why{
+    padding-bottom: 15px;
+    background-color: #1a123a;
+}
+        .div5 {
+            /* border: 2px solid salmon; */
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            justify-content: center;
+            padding: 40px 40px 40px;
+        }
+
+        .card {
+            flex: 0 0 calc(25% - 20px);
+            padding: 20px;
+
+
+        }
+
+        .div5 h1 {
+            font-size: 40px;
+            color: #2cff9a;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+        }
+
+        .why {
+            background-color: #1a123a;
+        }
+
+        .why h1 {
+            text-align: center;
+        }
+
+
+        /* ==================== DIV5 - Stats Cards ==================== */
+        .div5 {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            justify-content: center;
+            padding: 40px;
+        }
+
+        .card {
+            flex: 0 0 calc(25% - 20px);
+            padding: 20px;
+            text-align: center;
+            background-color: #251049;
+            border-radius: 10px;
+        }
+
+        .card h1 {
+            font-size: 40px;
+            font-weight: 700;
+            color: #2cff9a;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+        }
+
+        .card h4 {
+            margin-top: 10px;
+            font-weight: 500;
+            color: #ccc;
+        }
+
+        .card img {
+            width: 30px;
+            vertical-align: middle;
+            margin-left: 5px;
+        }
+
+
+
+        /* ==================== DIV7 - Features Grid ==================== */
+        .div7 {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 30px;
+            padding: 60px 40px;
+            background-color: #201237;
+        }
+
+        .grid-1,
+        .grid-2,
+        .grid-3,
+        .grid-4,
+        .grid-5 {
+            background-color: #251049;
+            padding: 30px;
+            border-radius: 10px;
+            color: white;
+        }
+
+        .grid-1 {
+            grid-row: span 2;
+        }
+
+        .grid-2,
+        .grid-3,
+        .grid-4 {
+            grid-column: span 2;
+        }
+
+        .grid-5 {
+            grid-column: span 1;
+        }
+
+        .grid-1 img,
+        .grid-2 img,
+        .grid-3 img,
+        .grid-5 img {
+            width: 50px;
+            margin-bottom: 15px;
+        }
+
+        .div7 h3 {
+            margin-bottom: 10px;
+            font-size: 24px;
+            color: #fff;
+        }
+
+        .div7 p {
+            font-size: 16px;
+            color: #ccc;
+        }
+
+        .div8 {
+            display: flex;
+            gap: 20px;
+            padding: 15px 200px 15px 200px;
+            background-color: #180C2C;
+        }
+
+        .you {
+            width: 100%;
+            background-color: #251049;
+            border-radius: 15px;
+            overflow: hidden;
+        }
+
+        iframe {
+            width: 100%;
+            display: block;
+            border: none;
+        }
+
+        .yo {
+            padding: 20px;
+        }
+
+        .yo h3 {
+            color: white;
+        }
+
+        .yo p {
+            color: rgb(176, 176, 173);
+        }
+
+        .yo {
+            color: rgb(116, 241, 116);
+        }
+
+        .why {
+            background-color: #1a123a;
+        }
+
+        .why h1 {
+            text-align: center;
+            color: white;
+        }
+
+        .div10 {
+            display: flex;
+            background-color: #1a123;
+            gap: 40px;
+        }
+
+        .grid-7 {
+            background-color: #251049 ;
+            display: grid;
+            gap: 10px;
+            padding: ;
+        }
+
+        .alex {
+            display: flex;
+            justify-content: flex-start;
+            align-items: center;
+        }
+
+        .e,
+        .f,
+        .g,
+        .h {
+            border: 1px solid;
+            border-radius: 50%;
+            width: 70px;
+            height: 40px;
+        }
+
+        .e,
+        .f,
+        .g,
+        .h,
+        img {
+            padding: 9px 5px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .div8 {
+            display: flex;
+            gap: 20px;
+            padding: 15px 200px 15px 200px;
+            background-color: #180C2C;
+        }
+
+        .you {
+            width: 100%;
+            background-color: #1a123a;
+            border-radius: 15px;
+            overflow: hidden;
+        }
+
+        iframe {
+            width: 100%;
+            display: block;
+            border: none;
+        }
+
+        .yo {
+            padding: 20px;
+        }
+
+        .yo h3 {
+            color: white;
+        }
+
+        .yo p {
+            color: rgb(176, 176, 173);
+        }
+
+        .yo {
+            color: rgb(116, 241, 116);
+        }
+
+        .zero {
+            background: url(footer-bg.png);
+            background-size: cover;
+            position: relative;
+            background-repeat: no-repeat;
+            min-height: 50vh;
+        }
+
+        .zero-content {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            color: white;
+            text-align: center;
+        }
+
+        .logo {
+            font-size: 72px;
+            font-weight: 800;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        .biri {
+            /* border: 2px solid tomato; */
+            display: flex;
+            flex-wrap: wrap;
+            gap: 25px;
+            justify-content: space-between;
+            /* margin: 20px 0; */
+
+        }
+
+        .m,
+        .o,
+        .n,
+        .l {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+
+        }
+
+        .wave {
+            background: linear-gradient(to top, #f2f206,
+                    orange,
+                    #fa6c07,
+                    #911662,
+                    #5718c5);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .feature {
+            text-align: center;
+        }
+
+        @media screen and (max-width: 576px) {
+
+            .m h3,
+            .list a,
+            .icon h3 {
+                font-size: 18px;
+            }
+
+            .a,
+            .icon {
+                display: none;
+            }
+
+            .bar {
+                background-color: #911662;
+            }
+
+            .cir {
+                width: 135px;
+            }
+
+            .mic {
+                width: 50px;
+                top: 15%;
+                left: 46%;
+            }
+
+            .new {
+                font-size: 12px;
+                top: 11%;
+                right: 34%;
+            }
+
+            .x {
+                width: 85%;
+                height: 22%;
+                left: 10%;
+                bottom: 43%;
+            }
+
+            .x p {
+                text-align: center;
+                font-size: 15px;
+            }
+            .x h1{
+                font-size: 20px;
+            }
+            .bt1{
+                width: 100%;
+                height: 55%;
+            }
+            .bt2{
+                width: 100%;
+                height: 55%;
+gap: 3px;            }
+
+            .about {
+                padding: 40px 20px 40px 30px;
+            }
+
+            .card {
+                flex: 0 0 calc(50% - 20px);
+            }
+
+            .div7 {
+                grid-template-columns: 1fr;
+                padding: 20px;
+                gap: 20px;
+            }
+
+            .grid-1,
+            .grid-2,
+            .grid-3,
+            .grid-4,
+            .grid-5 {
+                padding: 15px;
+            }
+
+            .div8 {
+                flex-direction: column;
+                padding: 15px;
+                gap: 10px;
+            }
+
+            .div10 {
+                flex-direction: column;
+                /* magic line */
+                text-align: center;
+                align-items: center;
+            }
+
+            .alex {
+                justify-content: center;
+                /* CENTER */
+            }
+
+            .biri {
+                flex: 1 1 50%;
+                align-items: center;
+            }
+
+            .logo {
+                font-size: 42px;
+            }
+
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <nav class="m">
+            <h3><span class="t">Tech</span><span class="wv">Wave</span></h3>
+        </nav>
+        <nav class="a">
+            <ul class="list">
+                <li><a href="">About</a></li>
+                <li><a href="">Episodes</a></li>
+                <li> <a href="">Host</a></li>
+            </ul>
+        </nav>
+        <nav class="icon">
+            <h3>
+                Subscribe
+            </h3>
+        </nav>
+        <!-- <nav class="bar">
+            <img src="bars-solid-full.svg" alt="">
+
+        </nav> -->
+    </header>
+    <div class="parent">
+        <div class="bg">
+            <img src="hero-bg.png" alt="">
+        </div>
+        <div class="cir">
+            <img src="hero-circle.png" alt="">
+        </div>
+        <div class="mic">
+            <img src="microphone.png" alt="">
+        </div>
+        <div class="new">NEW</div>
+
+        <div class="x">
+            <h1>
+                TechWave
+            </h1>
+            <p>
+                Your daily dose of tech insights,productivity hacs,and personal growth
+
+            </p>
+            <div class="box">
+                <div class="spo">
+                    <button class="bt1">
+                        <img src="spotify.png" alt="">
+                        <h2>Listen On Spotify</h2>
+                    </button>
+                </div>
+
+                <div class="sub">
+                    <button class="bt2">
+                        <img src="message.png" alt="">
+                        <h3>
+                            Subscribe
+                        </h3>
+                    </button>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="about">
+            <h1>About The Poscast</h1>
+            <p>Techwave is your go-to podcastor staying anead in the last-paced world or technology
+                We break down complex topics into digestible insights, explore productivity strategies that actually
+                work
+                and share stories of personal growth from industry leaders</p>
+            <br>
+            <p>Join thousands of voung professionals and tech enthusiasts who start their day with TechWave</p>
+        </div>
+    </div>
+    <div class="why">
+        <h1>
+            Why Choose TechWave
+        </h1>
+    </div>
+    <!-- ==================== Stats Cards ==================== -->
+    <div class="div5">
+        <div class="card">
+            <h1>150K <img src="message.png" alt=""></h1>
+            <h4>MONTHLY LISTENER</h4>
+        </div>
+        <div class="card">
+            <h1>200 <img src="clock.png" alt=""></h1>
+            <h4>EPISODES PUBLISHED</h4>
+        </div>
+        <div class="card">
+            <h1>4.9 <img src="message.png" alt=""></h1>
+            <h4>AVERAGE RATINGS</h4>
+        </div>
+        <div class="card">
+            <h1>50 <img src="message.png" alt=""></h1>
+            <h4>INDUSTRY EXPERTS</h4>
+        </div>
+    </div>
+
+    <!-- ==================== Features Grid ==================== -->
+    <div class="div7">
+        <div class="grid-1">
+            <img src="headphone.png" alt="">
+            <h3>Premium Audio Quality</h3>
+            <p>Experience crystal-clear sound with professional-grade recording equipment...</p>
+        </div>
+        <div class="grid-2">
+            <img src="device.png" alt="">
+            <h3>Mobile Friendly</h3>
+            <p>Listen on the go with seamless mobile experience and offline downloads.</p>
+        </div>
+        <div class="grid-3">
+            <img src="location.png" alt="">
+            <h3>Global Community</h3>
+            <p>Connect with tech enthusiasts from over 120 countries worldwide.</p>
+        </div>
+        <div class="grid-4">
+            <h3>Exclusive Interviews</h3>
+            <p>Get unprecedented access to industry leaders, founders, and tech visionaries...</p>
+        </div>
+        <div class="grid-5">
+            <img src="resource.png" alt="">
+            <h3>Rich Resources</h3>
+            <p>Access show notes, transcripts, and additional learning materials for every episode.</p>
+        </div>
+        <br>
+        <div class="feature">
+            <h2>Featured Episodes</h2>
+        </div>
+    </div>
+    <div class="div8">
+        <div class="you">
+            <iframe src="https://www.youtube.com/embed/WZMQ6huKlc4" allowfullscreen>
+            </iframe>
+            <div class="yo">
+                <h3>The Future of AI in
+                    Everyday Life
+                </h3>
+                <p>Exploring how artificial intelligence is transforming our daily routines and what to expect in the
+                    next
+                    decade</p>
+                <img src="clock.png" alt="">42 min
+            </div>
+        </div>
+        <div class="you">
+            <iframe src="https://www.youtube.com/embed/us6od8TL63Y27TeU" frameborder="0"></iframe>
+            <div class="yo">
+                <h3>
+                    Building better Habits for Remote Work
+                </h3>
+                <p>Practical straregies for staying productive and maintaining work-life balance in a remote environment
+                </p>
+                <img src="clock.png" alt=""> 35min
+            </div>
+        </div>
+        <div class="you">
+            <iframe src="https://www.youtube.com/embed/qstWFmlsyJCidBO4" frameborder="0"></iframe>
+            <div class="yo">
+                <h3>Career Growth in Tech:A Roadmap </h3>
+                <p>
+                    Experts advice on navigating your tech career from junior developer to senior leadership roles.
+                </p>
+                <img src="clock.png" alt=""> 51 min
+            </div>
+        </div>
+
+    </div>
+    <div class="wh">
+        <h3>
+            Meet The Host
+        </h3>
+    </div>
+    <div class="div10">
+        <div class="grid-6">
+            <img src="host.png" alt="">
+        </div>
+        <div class="grid-7">
+            <h2> Alex Kumar</h2>
+            <p>Tech entrepreneur,productivity expect , and lifelong learner .Alex has been in the tech industry for over
+                10
+                years,working with startups and
+                Fortune 500 companies . TechWave ,Alex shares insights from industry leaders and practical advice for
+                anyone
+                looking to grow in tech.
+            </p>
+            <div class="alex">
+
+                <div class="e">
+                    <img src="linkedin.png" alt="">
+                </div>
+                <div class="f">
+                    <img src="x.png" alt="">
+                </div>
+                <div class="g">
+                    <img src="instagram.png" alt="">
+                </div>
+                <div class="h">
+                    <img src="youtube.png" alt="">
+                </div>
+            </div>
+        </div>
+    </div>
+    <section class="zero">
+        <div class="zero-content">
+            <h1 class="logo"><span class="tech">Tech</span><span class="wave">Wave</span></h1>
+            <div class="biri">
+                <div class="l">
+                    <img src="spotify.png" alt="">
+                    <span>spotify</span>
+                </div>
+                <div class="m">
+                    <div> <img src="apple-podcast.png" alt=""></div>
+                    <span>Apple Podcast</span>
+                </div>
+                <div class="n">
+                    <img src="youtube-podcast.png" alt="">
+                    <span>YouTube</span>
+                </div>
+                <div class="o">
+                    <img src="twitter.png" alt=""> <span>Twiter</span>
+                </div>
+
+            </div>
+            <footer>
+                <p class="df">&copy 2026 TachWave Podcast.All rights reserved </p>
+            </footer>
+        </div>
+    </section>
+
+</body>
+
+</html>
